@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+downloads/
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+models/
+
+# Data
+data/processed/
+
+# VS Code
+.vscode/
