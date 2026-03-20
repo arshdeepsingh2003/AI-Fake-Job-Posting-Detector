@@ -1,6 +1,12 @@
 pandas
-scikit-learn
 numpy
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+nltk
+scipy
 joblib
 streamlit
 pytest
+gunicorn
