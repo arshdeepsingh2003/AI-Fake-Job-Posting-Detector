@@ -1,0 +1,14 @@
+{
+  "best_model": "XGBoost",
+  "best_threshold": 0.75,
+  "metadata_cols": [
+    "has_salary_range",
+    "has_company_logo",
+    "has_questions",
+    "telecommuting",
+    "description_length",
+    "requirements_length",
+    "title_word_count"
+  ],
+  "test_f1": 0.9786
+}

@@ -349,23 +349,7 @@ with tab1:
                 m2.metric("Confidence", f"{prob:.1%}")
                 m3.metric("Risk Level", risk)
 
-                # ── Fraud keyword scanner
-                st.markdown("##### 🔑 Keyword Analysis")
-                fraud_keywords = [
-                    "urgent", "guaranteed", "earn", "bank", "wire transfer",
-                    "send money", "work from home", "no experience needed",
-                    "unlimited earning", "act now", "registration fee",
-                    "easy money", "no interview", "starter kit",
-                    "limited spots", "apply immediately",
-                ]
-                found = [k for k in fraud_keywords if k in description.lower()]
-                if found:
-                    st.warning(
-                        f"⚠️ **{len(found)} suspicious keyword(s) found:** "
-                        f"{', '.join(found)}"
-                    )
-                else:
-                    st.success("✅ No common fraud keywords found in description.")
+                
 
         else:
             # Placeholder shown before user clicks Analyse

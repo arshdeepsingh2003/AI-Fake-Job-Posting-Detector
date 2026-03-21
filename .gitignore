@@ -1,27 +1,50 @@
-# Byte-compiled / optimized / DLL files
+# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
 
+# ── Virtual Environments ──────────────────────────────────────────────────────
 .venv/
-# Distribution / packaging
+venv/
+env/
+ENV/
+
+# ── Distribution / Packaging ──────────────────────────────────────────────────
 build/
 dist/
 *.egg-info/
-
 downloads/
+eggs/
+.eggs/
 
-# Pytest
+# ── Testing ───────────────────────────────────────────────────────────────────
 .pytest_cache/
+.coverage
+htmlcov/
 
-# Jupyter
+# ── Jupyter ───────────────────────────────────────────────────────────────────
 .ipynb_checkpoints/
 
-# Models
-models/
-
-# Data
+# ── Data — exclude large files, keep folder structure ─────────────────────────
+data/raw/*.csv
+data/raw/*.zip
 data/processed/
 
-# VS Code
+# ── IDE ───────────────────────────────────────────────────────────────────────
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+.env
+*.env
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
